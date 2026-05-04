@@ -1,0 +1,7 @@
+{
+  "name": "Clinical Conversation Assistant",
+  "description": "An application that listens to a clinical consultation, transcribes the conversation from multiple languages into English in real-time, and then summarizes it and extracts prescription details.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
